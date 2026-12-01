@@ -1,0 +1,7 @@
+attack_type,algorithm,total_profiles,recovered_profiles,eligible_profiles,eligible_recovered,overall_recovery_rate,eligible_recovery_rate
+brute-force,md5crypt,4,4,4,4,100.0,100.0
+brute-force,sha512crypt,4,2,4,2,50.0,50.0
+brute-force,yescrypt,4,1,4,1,25.0,25.0
+dictionary,md5crypt,4,1,1,1,25.0,100.0
+dictionary,sha512crypt,4,1,1,1,25.0,100.0
+dictionary,yescrypt,4,1,1,1,25.0,100.0

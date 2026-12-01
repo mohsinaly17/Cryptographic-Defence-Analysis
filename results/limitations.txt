@@ -1,0 +1,27 @@
+Experimental Limitations
+
+1. All experiments were conducted on a Kali Linux
+   virtual machine with limited CPU and RAM.
+
+2. The configured time limit was 300 seconds.
+   Some experiments exceeded this duration.
+
+3. The SHA-512-crypt P2 password differed from
+   the MD5-crypt P2 password.
+
+4. Some underlying plaintext profiles remain
+   unverified.
+
+5. The MD5 dictionary session was aborted after
+   315.29 seconds, but its exit code was not recorded.
+   Its timeout status remains unconfirmed.
+
+6. Dictionary experiments used four hashes per run.
+   Their recorded durations and timeout statuses
+   represent shared execution results.
+
+7. Recovery rates are specific to the synthetic
+   dataset and experimental environment.
+
+8. Unrecovered passwords should not be considered
+   impossible to recover.

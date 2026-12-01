@@ -1,0 +1,25 @@
+experiment_id,attack_type,algorithm,profile_id,password_length,dictionary_membership,duration_seconds,recovered,timeout,eligible_exposure,notes
+D-MD5CRYPT-P1,dictionary,md5crypt,P1,3,absent,315.29,no,likely,no,Session aborted
+D-MD5CRYPT-P2,dictionary,md5crypt,P2,4,absent,315.29,no,likely,no,Session aborted
+D-MD5CRYPT-P3,dictionary,md5crypt,P3,5,absent,315.29,no,likely,no,Session aborted
+D-MD5CRYPT-P4,dictionary,md5crypt,P4,5,present,315.29,yes,likely,yes,Successfully recovered
+D-SHA512CRYPT-P1,dictionary,sha512crypt,P1,3,absent,336.79,no,yes,no,Timeout confirmed
+D-SHA512CRYPT-P2,dictionary,sha512crypt,P2,4,absent,336.79,no,yes,no,Timeout confirmed
+D-SHA512CRYPT-P3,dictionary,sha512crypt,P3,5,absent,336.79,no,yes,no,Timeout confirmed
+D-SHA512CRYPT-P4,dictionary,sha512crypt,P4,5,present,336.79,yes,yes,yes,Successfully recovered
+D-YESCRYPT-P1,dictionary,yescrypt,P1,3,absent,300.24,no,yes,no,Timeout confirmed
+D-YESCRYPT-P2,dictionary,yescrypt,P2,4,absent,300.24,no,yes,no,Timeout confirmed
+D-YESCRYPT-P3,dictionary,yescrypt,P3,5,absent,300.24,no,yes,no,Timeout confirmed
+D-YESCRYPT-P4,dictionary,yescrypt,P4,5,present,300.24,yes,yes,yes,Successfully recovered
+B-MD5CRYPT-P1,brute-force,md5crypt,P1,3,absent,1.91,yes,no,yes,Session completed; exit code 0
+B-MD5CRYPT-P2,brute-force,md5crypt,P2,4,absent,3.52,yes,no,yes,Session completed; exit code 0
+B-MD5CRYPT-P3,brute-force,md5crypt,P3,5,absent,63.7,yes,no,yes,Session completed; exit code 0
+B-MD5CRYPT-P4,brute-force,md5crypt,P4,5,present,4.74,yes,no,yes,Session completed; exit code 0
+B-SHA512CRYPT-P1,brute-force,sha512crypt,P1,3,absent,7.13,yes,no,yes,Session completed; exit code 0
+B-SHA512CRYPT-P2,brute-force,sha512crypt,P2,4,absent,204.57,yes,no,yes,Exit code 0; plaintext differs from MD5 P2; dictionary absence verified
+B-SHA512CRYPT-P3,brute-force,sha512crypt,P3,5,absent,300.65,no,yes,yes,Timeout confirmed; exit code 124; plaintext unverified
+B-SHA512CRYPT-P4,brute-force,sha512crypt,P4,5,present,362.22,no,yes,yes,Timeout confirmed; exit code 124; elapsed time exceeded limit
+B-YESCRYPT-P1,brute-force,yescrypt,P1,3,absent,162.41,yes,no,yes,Session completed; exit code 0
+B-YESCRYPT-P2,brute-force,yescrypt,P2,4,absent,358.36,no,yes,yes,Timeout confirmed; exit code 124; elapsed time exceeded limit
+B-YESCRYPT-P3,brute-force,yescrypt,P3,5,absent,300.2,no,yes,yes,Timeout confirmed; exit code 124; plaintext unverified
+B-YESCRYPT-P4,brute-force,yescrypt,P4,5,present,300.1,no,yes,yes,Timeout confirmed; exit code 124

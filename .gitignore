@@ -1,0 +1,11 @@
+.venv/
+dataset/
+archive/
+wordlists/
+evidence/
+results/dictionary/
+results/brute-force/
+*.pot
+*.rec
+*.log
+__pycache__/
